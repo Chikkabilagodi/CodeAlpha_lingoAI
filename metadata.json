@@ -1,0 +1,8 @@
+{
+  "name": "LingoAI",
+  "description": "Understand Every Language. AI-powered multilingual text translator with Indian language prioritization, Kanglish support, context awareness, and tone control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
